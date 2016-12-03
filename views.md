@@ -1,9 +1,13 @@
 **detail page**
 
 detail20141.jsp
+
 detail20142.jsp
+
 detail20151.jsp
+
 detail20152.jsp
+
 detail20161.jsp
 
 -각각 2014,2015,2016년 1,2학기에 수강한 교과목의 상세 정보를 볼 수 있는 페이지이다.
